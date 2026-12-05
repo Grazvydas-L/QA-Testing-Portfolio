@@ -1,0 +1,27 @@
+[Automobilių sąrašas] Firefox naršyklėje neatidaromas pasirinkto automobilio aprašymas ir negalima balsuoti. [EP] [REQ 5.2]
+
+APLINKA
+Naršyklė ir versija: Firefox 160.0 (64-bit)
+OS: Windows 11
+Vartotojas: Vardenis3
+Adresas: https://buggy.justtestit.org/model/ckl2phsabijs71623vk0%7Cckl2phsabijs71623vqg 
+
+ATKŪRIMO ŽINGSNIAI
+1. Atidaromas puslapis
+2. "Login" Vardenis3 "Password" Symbol@3
+3. Spaudžiama "Login"
+4. Kvadrate "Overall Rating" spaudžiama nuotrauka
+5. Pasirenkamas "Diablo” modelis
+6. Puslapis užstringa/neužsikrauna
+
+TIKĖTAS REZULTATAS (su REQ)
+Įeiti į pasirinkta automobilį ir prabalsuoti. (REQ 5.2)
+
+FAKTINIS REZULTATAS
+Pasirinkus automobili, neatidaromas puslapis. Klaida 400.
+
+DAŽNUMAS (visada / x iš y kartų)
+Visada
+
+SUSIJĘ REQ,
+REQ 5.2
