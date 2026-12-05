@@ -1,0 +1,22 @@
+[WCAG] Puslapio prisitaikymas prie mobilaus telefono ekrano, mastelis 100% [WCAG 1.4.10 - Reflow]
+
+APLINKA
+Įrenginys: Samsung S24
+Naršyklė ir versija: Chrome 157.0.8103.50
+OS: Android 17
+
+Vartotojas: 
+Adresas: https://buggy.justtestit.org/model/ckl2phsabijs71623vk0%7Cckl2phsabijs71623vqg 
+
+ATKŪRIMO ŽINGSNIAI
+1. Atidaromas puslapis
+2. Naršoma po skirtingus puslapius
+
+TIKĖTAS REZULTATAS (su REQ)
+Visuose puslapiuose turinys prisitaikis prie telefono ekrano. (WCAG 1.4.10 - Reflow)
+
+FAKTINIS REZULTATAS
+Įėjus į detalesnį automobilio Diablo aprašymą puslapio turinys neprisitaiko prie ekrano.
+
+DAŽNUMAS (visada / x iš y kartų)
+Visada
