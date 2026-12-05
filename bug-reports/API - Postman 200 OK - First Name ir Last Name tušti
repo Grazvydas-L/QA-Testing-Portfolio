@@ -1,0 +1,28 @@
+Postman: "Firstname" ir "Lastname" eilutės tuščios, serveris rodo 200 OK.
+
+Aplinka:
+Postman
+API: https://restful-booker.herokuapp.com/
+
+Atkūrimo žingsniai:
+1. Išsiųsti POST užklausą į /booking.
+2. Pasirinkti Body → raw → JSON.
+3. Nustatyti firstname ir lastname reikšmes į tuščias eilutes ("").
+4. Paspausti Send.
+
+Tikėtas rezultatas:
+Serveris grąžina 400 Bad Request, nes vardas ir pavardė yra privalomi laukai.
+
+Faktinis rezultatas:
+Serveris grąžina 200 OK ir priima rezervaciją su tuščiais vardo bei pavardės laukais.
+
+Tinklo įrodymai:
+Metodas: POST
+Endpoint: /booking
+Statusas: 200
+firstname: ""
+lastname: ""
+Rezervacija sėkmingai sukurta.
+
+Dažnumas: 
+Visada.
